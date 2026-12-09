@@ -1,0 +1,30 @@
+[
+  {
+    "name": "抒情",
+    "prompt": "Mandarin pop ballad, warm breathy female vocal, piano and soft strings, gentle drums, emotional chorus lift, intimate close-mic, 76 BPM, polished radio mix"
+  },
+  {
+    "name": "合成器浪潮",
+    "prompt": "English synthwave, analog synth bass, gated reverb drums, neon pads, distant male vocal, driving night-drive groove, 108 BPM, wide cinematic stereo"
+  },
+  {
+    "name": "空白",
+    "prompt": ""
+  },
+  {
+    "name": "电子",
+    "prompt": "Mandarin dark alt-pop, moody female vocal, deep sub bass, sparse trap hats, minor-key synths, intimate verse then bigger chorus, 96 BPM, clean modern production"
+  },
+  {
+    "name": "现代戏曲",
+    "prompt": "Modern Chinese opera fusion, Mandarin, xiqu-inspired melodic lines with gliding tones and ornamental turns, bright female vocal with controlled vibrato, erhu and pipa over electronic drums and warm synth pads, dramatic verse then explosive chorus, 92 BPM, theatrical but contemporary mix, no Western pop belting"
+  },
+  {
+    "name": "动感",
+    "prompt": ""
+  },
+  {
+    "name": "自定义",
+    "prompt": ""
+  }
+]

@@ -1,0 +1,613 @@
+{
+  "schema": 1,
+  "pairs": {
+    "README.md": {
+      "en": "README_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "condensed",
+          "h_en": "3c4784a0341d3263",
+          "h_src": "bcd9d280ee0ebe56",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "核心功能",
+          "en": "Core features",
+          "mode": "condensed",
+          "h_en": "5fa5c3a7dc1d8644",
+          "h_src": "0d2f4a0237f906dd",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "环境依赖",
+          "en": "Requirements",
+          "mode": "condensed",
+          "h_en": "8ef00c24cbbfef21",
+          "h_src": "0c3dcce17ea1da27",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "安装",
+          "en": "Install",
+          "mode": "condensed",
+          "h_en": "acde15ebe41a8856",
+          "h_src": "8390d7fb560249c2",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "使用方法",
+          "en": "Usage",
+          "mode": "condensed",
+          "h_en": "2e52f4592c5270e6",
+          "h_src": "9712e91ecd81be4f",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "目录结构",
+          "en": "Repository layout",
+          "mode": "condensed",
+          "h_en": "7483ef686cea8e9c",
+          "h_src": "8fc71ade5b67b161",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "配置与注意事项",
+          "en": "Configuration & hard rules",
+          "mode": "condensed",
+          "h_en": "9236b88b0a527fe1",
+          "h_src": "8b19edd01b17d0e5",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "许可与出处",
+          "en": "License and attribution",
+          "mode": "condensed",
+          "h_en": "46273c343e296710",
+          "h_src": "6addf6faea7c98f3",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "文档索引",
+          "en": "Documentation index",
+          "mode": "condensed",
+          "h_en": "938f8835b108aa34",
+          "h_src": "562c33b8ae6945da",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "da90562311874589"
+    },
+    "docs/01-mechanism.md": {
+      "en": "docs/01-mechanism_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "30cdc5be66158982",
+          "h_src": "151a1938ed6aa1ba",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🧭 两条续接路线：怎么选（实测对比）",
+          "en": "🧭 The two continuation routes: how to choose (measured comparison)",
+          "mode": "full",
+          "h_en": "d7d96d7f7495eed4",
+          "h_src": "9e7bc783b9482525",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "协议出处（ComfyUI 原生，无需 monkey patch）",
+          "en": "Protocol sources (native ComfyUI, no monkey patching needed)",
+          "mode": "full",
+          "h_en": "6e0709cf043707ab",
+          "h_src": "4e8089da47d55d69",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🔍 放大之后：哪条线留在原生域（0.6.8 全流程实测）",
+          "en": "🔍 After upscaling: which line stays in the native domain (measured on the 0.6.8 full flow)",
+          "mode": "full",
+          "h_en": "cb59e4c39f1e3c5b",
+          "h_src": "acd3e56322b18cc6",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "与像素续接的关系",
+          "en": "Relation to pixel continuation",
+          "mode": "full",
+          "h_en": "ae0947d21dd82654",
+          "h_src": "586d455ac1d6d210",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "时序网格（为什么只有特定帧数可用）",
+          "en": "Timing grid (why only specific frame counts are usable)",
+          "mode": "full",
+          "h_en": "865cb0f191594a9a",
+          "h_src": "d89a0dfe289558ea",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "⚠️ 为什么必须裁头",
+          "en": "⚠️ Why the head must be trimmed",
+          "mode": "full",
+          "h_en": "bc6c04e9e204df98",
+          "h_src": "ffbbd5e0dddf13f2",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🔍 裁多少帧：不让你配，由节点当场量",
+          "en": "🔍 How many frames to trim: not configurable, measured on the spot by the node",
+          "mode": "full",
+          "h_en": "005df3ca20948853",
+          "h_src": "4d5f140292637850",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🛡 运行时契约（时序网格护栏）",
+          "en": "🛡 Runtime contract (timing-grid guard rail)",
+          "mode": "full",
+          "h_en": "bb9fd0cd222dcf47",
+          "h_src": "82cb2a3be4aeaa7f",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🔊 音频窗对齐口径",
+          "en": "🔊 Audio window alignment convention",
+          "mode": "full",
+          "h_en": "153ee1627ce4c4cf",
+          "h_src": "61bcdc26462d6a90",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "06ca2288755a21d0"
+    },
+    "docs/02-parameters.md": {
+      "en": "docs/02-parameters_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "079cc17199a493a9",
+          "h_src": "259e6c3355d1dffb",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "参数",
+          "en": "Parameters",
+          "mode": "full",
+          "h_en": "8949041f792af998",
+          "h_src": "f6182014a955c211",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "3b58595bdd4d51e5"
+    },
+    "docs/03-sampling-and-design.md": {
+      "en": "docs/03-sampling-and-design_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "fa8219b10a8df960",
+          "h_src": "91d08ea4bdee6025",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "✅ 默认够用 —— 先别调参",
+          "en": "✅ Good enough by default — don't touch the knobs first",
+          "mode": "full",
+          "h_en": "738bf32f0c15f0f8",
+          "h_src": "9d9abafabb472104",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "4.1 全流程档：**8 个节点全在场**（`examples/fullflow_second_pass_latent_upscale_ui.json`）（原 README §4.1）",
+          "en": "4.1 Full-flow tier: **all 8 nodes present** (`examples/fullflow_second_pass_latent_upscale_ui.json`) (formerly README §4.1)",
+          "mode": "full",
+          "h_en": "5f70367bc0052ef4",
+          "h_src": "684a8ee96026ec61",
+          "seeded": "by-number"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "e0c4d1c18fb4b8e2"
+    },
+    "docs/04-canvas-and-widgets.md": {
+      "en": "docs/04-canvas-and-widgets_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "f06d8decfa98c668",
+          "h_src": "285e4de2b2516475",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "285e4de2b2516475"
+    },
+    "docs/05-troubleshooting.md": {
+      "en": "docs/05-troubleshooting_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "79f8b270ff765405",
+          "h_src": "f540ab61d5b9ca1e",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "排障",
+          "en": "Troubleshooting",
+          "mode": "full",
+          "h_en": "f3551adc582f2085",
+          "h_src": "e9b9e1d6ff6ec659",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🔧 工作流文件被改坏的自检（随包工具）",
+          "en": "🔧 Self-check for a corrupted workflow file (bundled tool)",
+          "mode": "full",
+          "h_en": "7e36a09f9c5af0a3",
+          "h_src": "fbc30074c0c407fa",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🤖 API 提交（脚本 / 程序化）",
+          "en": "🤖 API submission (script / programmatic)",
+          "mode": "full",
+          "h_en": "87cb17fc53f859c3",
+          "h_src": "f5b4e48432500b5a",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "排障表（补：原 README §9）",
+          "en": "Troubleshooting table (addendum: former README §9)",
+          "mode": "full",
+          "h_en": "d138a8ba7052124c",
+          "h_src": "f7849e11bc1fc0bc",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "常见疑问（FAQ，补：原 README §10）",
+          "en": "FAQ (addendum: former README §10)",
+          "mode": "full",
+          "h_en": "d1cfce317fd09a83",
+          "h_src": "6132fae0351843b9",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "e81fe8e3d1216b5c"
+    },
+    "docs/06-continuity-scripting.md": {
+      "en": "docs/06-continuity-scripting_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "163e6eaebe9a4d53",
+          "h_src": "bcfb2f147a98344f",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🎬 接缝处的对话规避与音频处理（出词纪律 + 音频缝配套）",
+          "en": "🎬 Dialogue avoidance and audio handling at the seam (prompt-side discipline + audio-seam pairing)",
+          "mode": "full",
+          "h_en": "35e6b1008829166e",
+          "h_src": "e978decc7b9b051e",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "c046d84ff172f569"
+    },
+    "docs/07-chain.md": {
+      "en": "docs/07-chain_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "c74b107c435ab87b",
+          "h_src": "6a4319fd31cc0c53",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "参数（可选格，一律在 `status` 之后追加 / **默认 ⇒ 老图行为逐位不变**）",
+          "en": "Parameters (optional cells, always appended after `status` / **default ⇒ old-graph behaviour bit-exact unchanged**)",
+          "mode": "full",
+          "h_en": "88af8e28b63a0530",
+          "h_src": "f2f543b358322c20",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "词分发：第 k 块喂第 k 段",
+          "en": "Prompt dispatch: block k feeds stage k",
+          "mode": "full",
+          "h_en": "f1aa3af18a5dab6d",
+          "h_src": "34f9c858377bb240",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "⏩ Finite Run：一次提交跑完 N 段（无头连跑，0.6.36）",
+          "en": "⏩ Finite Run: run N segments in one submission (headless, 0.6.36)",
+          "mode": "full",
+          "h_en": "efb07e2b9a05fe13",
+          "h_src": "d9bc1dca8c9f33bc",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "拼接成片：包内一键，不依赖外部 ffmpeg",
+          "en": "Concat into a film: one click in the pack, no external ffmpeg",
+          "mode": "full",
+          "h_en": "101f00009cbabd53",
+          "h_src": "8b2b7b72d2d30147",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "音轨档 / 画质档（`audio_out` · `video_crf`，2026-09-22 追加）",
+          "en": "Audio profile / video profile (`audio_out` · `video_crf`, added 2026-09-22)",
+          "mode": "full",
+          "h_en": "0a41e197454de742",
+          "h_src": "5670116dcb2bb6b5",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "段号推进：**表驱动，五处一起动**",
+          "en": "Stage-number advance: **table-driven, five places move together**",
+          "mode": "full",
+          "h_en": "64da3a556b649a22",
+          "h_src": "254d59c28c4800af",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "`run_id` 同步：**同样表驱动，六处一起动**（0.6.19）",
+          "en": "`run_id` sync: **also table-driven, six places move together** (0.6.19)",
+          "mode": "full",
+          "h_en": "50264265c83ae782",
+          "h_src": "41e91af93b3d8278",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "第 1 段：**什么都不用做**（不用手动旁路）",
+          "en": "Stage 1: **nothing to do** (no manual bypass)",
+          "mode": "full",
+          "h_en": "89f391e5cefeb763",
+          "h_src": "ad3f3ca641cab5d2",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "状态格（点了没反应就看它）",
+          "en": "The status cell (look here when a click does nothing)",
+          "mode": "full",
+          "h_en": "671e1bf1138d8237",
+          "h_src": "b84662775d8fb532",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "声锚（voice_anchor，0.6.19）：跨说话人续接时锁定音色",
+          "en": "Voice anchor (voice_anchor, 0.6.19): lock timbre when continuing across speakers",
+          "mode": "full",
+          "h_en": "d60b3727ed0d5d55",
+          "h_src": "6f2d42af864e64c7",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "续接的参考图怎么给：全片同一组，或跟着镜头走",
+          "en": "How to feed reference images to a continuation: one set for the whole run, or follow the shot",
+          "mode": "full",
+          "h_en": "e167637b12b32c13",
+          "h_src": "0185a732e4e10e3f",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "84db139de8f11902"
+    },
+    "docs/08-testing.md": {
+      "en": "docs/08-testing_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "49eb4fc2e1e5860b",
+          "h_src": "5d1d2e98828facd9",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "单测（零 GPU、秒级）",
+          "en": "Unit tests (zero GPU, seconds)",
+          "mode": "full",
+          "h_en": "60f9f7dfad021ce4",
+          "h_src": "f1893cef26c4883e",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "前端纯函数的单测（node 跑、零依赖）",
+          "en": "Unit tests for front-end pure functions (run by node, zero dependencies)",
+          "mode": "full",
+          "h_en": "699d87543513febc",
+          "h_src": "bfecf36a0f73e534",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "🔴 改前端之后的必跑清单（2026-10-15 立，有实测依据）",
+          "en": "🔴 Checklist after changing the front-end (established 2026-10-15, from measurements)",
+          "mode": "full",
+          "h_en": "5d3edce4f0632442",
+          "h_src": "fbdffb0164d99827",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "V3 外壳与默认出口（零 GPU、秒级）",
+          "en": "V3 shell and default exit (zero GPU, seconds)",
+          "mode": "full",
+          "h_en": "4a1cede495e22c3f",
+          "h_src": "ed05ad902d97808e",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "tools/ 下的其他自检（完整清单见 [`tools/README.md`](../tools/README.md)）",
+          "en": "Other self-checks under tools/ (full list in [`tools/README.md`](../tools/README.md))",
+          "mode": "full",
+          "h_en": "dcbbcc069dd57049",
+          "h_src": "f80cfa79c3969766",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "最小可运行分发集（给用户/分发用，不是开发件）",
+          "en": "Minimal runnable distribution set (for users/distribution, not a development artifact)",
+          "mode": "full",
+          "h_en": "82d7fbb0c289cb44",
+          "h_src": "01ed40c44215cde2",
+          "seeded": "by-position"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "63b94a9550fd4a61"
+    },
+    "docs/09-metrics.md": {
+      "en": "docs/09-metrics_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "9106471bf929709b",
+          "h_src": "dc0a1dfa6cd657a4",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "1. 先说结论：哪些量有数、哪些没数",
+          "en": "1. The conclusion first: which quantities have numbers and which don't",
+          "mode": "full",
+          "h_en": "b64ec75dc72a3421",
+          "h_src": "087ffdd8ed7b105a",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "2. E3 · DTW 对齐代价怎么读",
+          "en": "2. E3 · How to read the DTW alignment cost",
+          "mode": "full",
+          "h_en": "5e34b1796bc2b977",
+          "h_src": "90d9527d1ed9d7f4",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "3. E4 · 漂移曲线斜率怎么读",
+          "en": "3. E4 · How to read the drift-curve slope",
+          "mode": "full",
+          "h_en": "54e14d067caff506",
+          "h_src": "c1aec2c89cba091e",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "4. 为什么这些只能是「参考区间」而不是「阈值」",
+          "en": "4. Why these can only be \"reference ranges\" and not \"thresholds\"",
+          "mode": "full",
+          "h_en": "7ee403d17e42462f",
+          "h_src": "802dc1244432da26",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "5. 自校准三步（推荐每台机器自己跑）",
+          "en": "5. Self-calibration in three steps (recommended: run it on each machine yourself)",
+          "mode": "full",
+          "h_en": "dc4c29e7d622a9c5",
+          "h_src": "222de6f1f1a1b57f",
+          "seeded": "by-number"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "6886d24ff831c09b"
+    },
+    "docs/10-audio-seam-and-concat.md": {
+      "en": "docs/10-audio-seam-and-concat_EN.md",
+      "sections": [
+        {
+          "zh": "(preamble)",
+          "en": "(preamble)",
+          "mode": "full",
+          "h_en": "f536b7a73371761b",
+          "h_src": "669e39acec5b0099",
+          "seeded": "by-position"
+        },
+        {
+          "zh": "7.1 多段拼接：N 个 mp4 怎么接成一条",
+          "en": "7.1 Multi-segment concatenation: how to join N mp4 files into one",
+          "mode": "full",
+          "h_en": "da51fbe614579c06",
+          "h_src": "b1acb9802fe1f3ba",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "7.2 床窗语音规避：判据能抓什么、抓不住什么（务必先读）",
+          "en": "7.2 Bed-window speech avoidance: what the criteria can and cannot catch (read this first)",
+          "mode": "todo",
+          "h_en": "a743f89748838318",
+          "h_src": "0405146eb15ac4b0",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "7.3 调参指南：每个旋钮的推荐值与开关理由（0.6.5 实测定稿）",
+          "en": "7.3 Tuning guide: recommended value and rationale for every knob (finalized by measurement in 0.6.5)",
+          "mode": "full",
+          "h_en": "665b3d8a79c62d83",
+          "h_src": "a6781e59fb73e8e6",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "7.3.1 🔴 台词保护：**缩短 patch 才是主防线，守卫只是兜底**",
+          "en": "7.3.1 🔴 Dialogue protection: **shortening patch is the main defense; the guard is only a backstop**",
+          "mode": "full",
+          "h_en": "38e1c551525663b3",
+          "h_src": "41cdd545c36d2cd7",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "7.3.2 孤立瞬态抑制（declick）：治「安静背景里的一处孤立瞬态」",
+          "en": "7.3.2 Isolated-transient suppression (declick): fixing \"a single isolated transient in a quiet background\"",
+          "mode": "full",
+          "h_en": "a6217461e5a116f0",
+          "h_src": "1e0ff9e687496291",
+          "seeded": "by-number"
+        },
+        {
+          "zh": "7.4 API / 脚本用户：不开画布怎么用（⚠ 先看\"哪些是 UI 特性\"）",
+          "en": "7.4 API / script users: how to use it without the canvas (⚠ read \"which features are UI-only\" first)",
+          "mode": "full",
+          "h_en": "6c0f662467110fae",
+          "h_src": "a52d6ac220ea8df0",
+          "seeded": "by-number"
+        }
+      ],
+      "acks": [],
+      "stamped": "2026-10-26",
+      "src_sha": "068491bc51cdce1e"
+    }
+  }
+}

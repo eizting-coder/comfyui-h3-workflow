@@ -1,0 +1,1852 @@
+{
+  "id": "lazy-animate-workbench",
+  "revision": 0,
+  "last_node_id": 7,
+  "last_link_id": 9,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LazyAnimateLoader",
+      "pos": [
+        40,
+        40
+      ],
+      "size": [
+        440,
+        290
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "动作模型",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "动作模型"
+          }
+        },
+        {
+          "name": "动作精度",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "动作精度"
+          }
+        },
+        {
+          "name": "替换模型",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "替换模型"
+          }
+        },
+        {
+          "name": "替换精度",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "替换精度"
+          }
+        },
+        {
+          "name": "CLIP",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "CLIP"
+          }
+        },
+        {
+          "name": "CLIP类型",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "CLIP类型"
+          }
+        },
+        {
+          "name": "VAE",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "VAE"
+          }
+        },
+        {
+          "name": "视觉",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "视觉"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "动作模型",
+          "type": "MODEL",
+          "links": [
+            1
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "替换模型",
+          "type": "MODEL",
+          "links": [
+            3
+          ],
+          "slot_index": 1
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            5
+          ],
+          "slot_index": 2
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            6
+          ],
+          "slot_index": 3
+        },
+        {
+          "name": "视觉",
+          "type": "CLIP_VISION",
+          "links": [
+            7
+          ],
+          "slot_index": 4
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LazyAnimateLoader"
+      },
+      "widgets_values": [
+        "Animate\\Wan2.2-Animate-14B-Q4_K_S.gguf",
+        "default",
+        "Animate\\Wan2_2-Animate-14B_fp8_e4m3fn_scaled_KJ.safetensors",
+        "default",
+        "nsfw_wan_umt5-xxl_bf16_fixed.safetensors",
+        "wan",
+        "wan_2.1_vae.safetensors",
+        "clip_vision_h.safetensors"
+      ],
+      "title": "Lazy 动作加载"
+    },
+    {
+      "id": 2,
+      "type": "LazyH3LoraStack",
+      "pos": [
+        40,
+        380
+      ],
+      "size": [
+        440,
+        300
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "槽位数",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "槽位数"
+          }
+        },
+        {
+          "name": "启用_1",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_1"
+          }
+        },
+        {
+          "name": "LoRA_1",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_1"
+          }
+        },
+        {
+          "name": "强度_1",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_1"
+          }
+        },
+        {
+          "name": "触发词_1",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_1"
+          }
+        },
+        {
+          "name": "启用_2",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_2"
+          }
+        },
+        {
+          "name": "LoRA_2",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_2"
+          }
+        },
+        {
+          "name": "强度_2",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_2"
+          }
+        },
+        {
+          "name": "触发词_2",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_2"
+          }
+        },
+        {
+          "name": "启用_3",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_3"
+          }
+        },
+        {
+          "name": "LoRA_3",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_3"
+          }
+        },
+        {
+          "name": "强度_3",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_3"
+          }
+        },
+        {
+          "name": "触发词_3",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_3"
+          }
+        },
+        {
+          "name": "启用_4",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_4"
+          }
+        },
+        {
+          "name": "LoRA_4",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_4"
+          }
+        },
+        {
+          "name": "强度_4",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_4"
+          }
+        },
+        {
+          "name": "触发词_4",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_4"
+          }
+        },
+        {
+          "name": "启用_5",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_5"
+          }
+        },
+        {
+          "name": "LoRA_5",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_5"
+          }
+        },
+        {
+          "name": "强度_5",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_5"
+          }
+        },
+        {
+          "name": "触发词_5",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_5"
+          }
+        },
+        {
+          "name": "启用_6",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_6"
+          }
+        },
+        {
+          "name": "LoRA_6",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_6"
+          }
+        },
+        {
+          "name": "强度_6",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_6"
+          }
+        },
+        {
+          "name": "触发词_6",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_6"
+          }
+        },
+        {
+          "name": "启用_7",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_7"
+          }
+        },
+        {
+          "name": "LoRA_7",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_7"
+          }
+        },
+        {
+          "name": "强度_7",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_7"
+          }
+        },
+        {
+          "name": "触发词_7",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_7"
+          }
+        },
+        {
+          "name": "启用_8",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_8"
+          }
+        },
+        {
+          "name": "LoRA_8",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_8"
+          }
+        },
+        {
+          "name": "强度_8",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_8"
+          }
+        },
+        {
+          "name": "触发词_8",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_8"
+          }
+        },
+        {
+          "name": "启用_9",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_9"
+          }
+        },
+        {
+          "name": "LoRA_9",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_9"
+          }
+        },
+        {
+          "name": "强度_9",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_9"
+          }
+        },
+        {
+          "name": "触发词_9",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_9"
+          }
+        },
+        {
+          "name": "启用_10",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_10"
+          }
+        },
+        {
+          "name": "LoRA_10",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_10"
+          }
+        },
+        {
+          "name": "强度_10",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_10"
+          }
+        },
+        {
+          "name": "触发词_10",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_10"
+          }
+        },
+        {
+          "name": "启用_11",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_11"
+          }
+        },
+        {
+          "name": "LoRA_11",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_11"
+          }
+        },
+        {
+          "name": "强度_11",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_11"
+          }
+        },
+        {
+          "name": "触发词_11",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_11"
+          }
+        },
+        {
+          "name": "启用_12",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_12"
+          }
+        },
+        {
+          "name": "LoRA_12",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_12"
+          }
+        },
+        {
+          "name": "强度_12",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_12"
+          }
+        },
+        {
+          "name": "触发词_12",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_12"
+          }
+        },
+        {
+          "name": "启用_13",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_13"
+          }
+        },
+        {
+          "name": "LoRA_13",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_13"
+          }
+        },
+        {
+          "name": "强度_13",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_13"
+          }
+        },
+        {
+          "name": "触发词_13",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_13"
+          }
+        },
+        {
+          "name": "启用_14",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_14"
+          }
+        },
+        {
+          "name": "LoRA_14",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_14"
+          }
+        },
+        {
+          "name": "强度_14",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_14"
+          }
+        },
+        {
+          "name": "触发词_14",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_14"
+          }
+        },
+        {
+          "name": "启用_15",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_15"
+          }
+        },
+        {
+          "name": "LoRA_15",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_15"
+          }
+        },
+        {
+          "name": "强度_15",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_15"
+          }
+        },
+        {
+          "name": "触发词_15",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_15"
+          }
+        },
+        {
+          "name": "启用_16",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_16"
+          }
+        },
+        {
+          "name": "LoRA_16",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_16"
+          }
+        },
+        {
+          "name": "强度_16",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_16"
+          }
+        },
+        {
+          "name": "触发词_16",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_16"
+          }
+        },
+        {
+          "name": "model_fl",
+          "type": "MODEL",
+          "link": 1,
+          "shape": 7
+        },
+        {
+          "name": "model_ref",
+          "type": "MODEL",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model_fl",
+          "type": "MODEL",
+          "links": [
+            2
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "model_ref",
+          "type": "MODEL",
+          "links": null,
+          "slot_index": 1
+        },
+        {
+          "name": "触发词",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LazyH3LoraStack"
+      },
+      "widgets_values": [
+        3,
+        true,
+        "lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors",
+        1.0,
+        "",
+        true,
+        "Animate\\WanAnimate_relight_lora_fp16.safetensors",
+        1.0,
+        "",
+        true,
+        "Animate\\genitals_helper_v1.0_e219.safetensors",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        ""
+      ],
+      "title": "Lazy H3 多LoRA"
+    },
+    {
+      "id": 3,
+      "type": "LazyH3LoraStack",
+      "pos": [
+        40,
+        740
+      ],
+      "size": [
+        440,
+        300
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "槽位数",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "槽位数"
+          }
+        },
+        {
+          "name": "启用_1",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_1"
+          }
+        },
+        {
+          "name": "LoRA_1",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_1"
+          }
+        },
+        {
+          "name": "强度_1",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_1"
+          }
+        },
+        {
+          "name": "触发词_1",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_1"
+          }
+        },
+        {
+          "name": "启用_2",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_2"
+          }
+        },
+        {
+          "name": "LoRA_2",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_2"
+          }
+        },
+        {
+          "name": "强度_2",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_2"
+          }
+        },
+        {
+          "name": "触发词_2",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_2"
+          }
+        },
+        {
+          "name": "启用_3",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_3"
+          }
+        },
+        {
+          "name": "LoRA_3",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_3"
+          }
+        },
+        {
+          "name": "强度_3",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_3"
+          }
+        },
+        {
+          "name": "触发词_3",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_3"
+          }
+        },
+        {
+          "name": "启用_4",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_4"
+          }
+        },
+        {
+          "name": "LoRA_4",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_4"
+          }
+        },
+        {
+          "name": "强度_4",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_4"
+          }
+        },
+        {
+          "name": "触发词_4",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_4"
+          }
+        },
+        {
+          "name": "启用_5",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_5"
+          }
+        },
+        {
+          "name": "LoRA_5",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_5"
+          }
+        },
+        {
+          "name": "强度_5",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_5"
+          }
+        },
+        {
+          "name": "触发词_5",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_5"
+          }
+        },
+        {
+          "name": "启用_6",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_6"
+          }
+        },
+        {
+          "name": "LoRA_6",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_6"
+          }
+        },
+        {
+          "name": "强度_6",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_6"
+          }
+        },
+        {
+          "name": "触发词_6",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_6"
+          }
+        },
+        {
+          "name": "启用_7",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_7"
+          }
+        },
+        {
+          "name": "LoRA_7",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_7"
+          }
+        },
+        {
+          "name": "强度_7",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_7"
+          }
+        },
+        {
+          "name": "触发词_7",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_7"
+          }
+        },
+        {
+          "name": "启用_8",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_8"
+          }
+        },
+        {
+          "name": "LoRA_8",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_8"
+          }
+        },
+        {
+          "name": "强度_8",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_8"
+          }
+        },
+        {
+          "name": "触发词_8",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_8"
+          }
+        },
+        {
+          "name": "启用_9",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_9"
+          }
+        },
+        {
+          "name": "LoRA_9",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_9"
+          }
+        },
+        {
+          "name": "强度_9",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_9"
+          }
+        },
+        {
+          "name": "触发词_9",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_9"
+          }
+        },
+        {
+          "name": "启用_10",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_10"
+          }
+        },
+        {
+          "name": "LoRA_10",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_10"
+          }
+        },
+        {
+          "name": "强度_10",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_10"
+          }
+        },
+        {
+          "name": "触发词_10",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_10"
+          }
+        },
+        {
+          "name": "启用_11",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_11"
+          }
+        },
+        {
+          "name": "LoRA_11",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_11"
+          }
+        },
+        {
+          "name": "强度_11",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_11"
+          }
+        },
+        {
+          "name": "触发词_11",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_11"
+          }
+        },
+        {
+          "name": "启用_12",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_12"
+          }
+        },
+        {
+          "name": "LoRA_12",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_12"
+          }
+        },
+        {
+          "name": "强度_12",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_12"
+          }
+        },
+        {
+          "name": "触发词_12",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_12"
+          }
+        },
+        {
+          "name": "启用_13",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_13"
+          }
+        },
+        {
+          "name": "LoRA_13",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_13"
+          }
+        },
+        {
+          "name": "强度_13",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_13"
+          }
+        },
+        {
+          "name": "触发词_13",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_13"
+          }
+        },
+        {
+          "name": "启用_14",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_14"
+          }
+        },
+        {
+          "name": "LoRA_14",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_14"
+          }
+        },
+        {
+          "name": "强度_14",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_14"
+          }
+        },
+        {
+          "name": "触发词_14",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_14"
+          }
+        },
+        {
+          "name": "启用_15",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_15"
+          }
+        },
+        {
+          "name": "LoRA_15",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_15"
+          }
+        },
+        {
+          "name": "强度_15",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_15"
+          }
+        },
+        {
+          "name": "触发词_15",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_15"
+          }
+        },
+        {
+          "name": "启用_16",
+          "type": "BOOLEAN",
+          "link": null,
+          "widget": {
+            "name": "启用_16"
+          }
+        },
+        {
+          "name": "LoRA_16",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "LoRA_16"
+          }
+        },
+        {
+          "name": "强度_16",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "强度_16"
+          }
+        },
+        {
+          "name": "触发词_16",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "触发词_16"
+          }
+        },
+        {
+          "name": "model_fl",
+          "type": "MODEL",
+          "link": 3,
+          "shape": 7
+        },
+        {
+          "name": "model_ref",
+          "type": "MODEL",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model_fl",
+          "type": "MODEL",
+          "links": [
+            4
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "model_ref",
+          "type": "MODEL",
+          "links": null,
+          "slot_index": 1
+        },
+        {
+          "name": "触发词",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LazyH3LoraStack"
+      },
+      "widgets_values": [
+        3,
+        true,
+        "lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors",
+        1.0,
+        "",
+        true,
+        "Animate\\WanAnimate_relight_lora_fp16.safetensors",
+        1.0,
+        "",
+        true,
+        "genitals_helper_v1.0_e219.safetensors",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        "",
+        true,
+        "none",
+        1.0,
+        ""
+      ],
+      "title": "Lazy H3 多LoRA"
+    },
+    {
+      "id": 4,
+      "type": "LazyAnimateWorkbench",
+      "pos": [
+        520,
+        40
+      ],
+      "size": [
+        900,
+        860
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "起始秒",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "起始秒"
+          }
+        },
+        {
+          "name": "结束秒",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "结束秒"
+          }
+        },
+        {
+          "name": "总时长(秒)",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "总时长(秒)"
+          }
+        },
+        {
+          "name": "宽度",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "宽度"
+          }
+        },
+        {
+          "name": "高度",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "高度"
+          }
+        },
+        {
+          "name": "帧率",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "帧率"
+          }
+        },
+        {
+          "name": "正向",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "正向"
+          }
+        },
+        {
+          "name": "负向",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "负向"
+          }
+        },
+        {
+          "name": "模式",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "模式"
+          }
+        },
+        {
+          "name": "时间线",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "时间线"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "任务",
+          "type": "STRING",
+          "links": [
+            8
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LazyAnimateWorkbench"
+      },
+      "widgets_values": [
+        0,
+        0,
+        0,
+        480,
+        832,
+        16,
+        "注意地上的光影也要同步",
+        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走",
+        "动作迁移",
+        "{\"mode\":\"动作迁移\",\"width\":480,\"height\":832,\"fps\":16,\"startSec\":0,\"endSec\":0,\"durationSec\":0,\"followTrack\":true,\"positive\":\"注意地上的光影也要同步\",\"negative\":\"色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走\",\"segments\":[],\"refs\":[],\"pointsPositive\":[],\"pointsNegative\":[]}"
+      ],
+      "title": "Lazy 迁移模仿工作台"
+    },
+    {
+      "id": 5,
+      "type": "LazyAnimateGenerate",
+      "pos": [
+        1480,
+        40
+      ],
+      "size": [
+        400,
+        360
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "动作模型",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "name": "替换模型",
+          "type": "MODEL",
+          "link": 4
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "link": 5
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "link": 6
+        },
+        {
+          "name": "视觉",
+          "type": "CLIP_VISION",
+          "link": 7
+        },
+        {
+          "name": "任务",
+          "type": "STRING",
+          "link": 8
+        },
+        {
+          "name": "种子",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "种子"
+          }
+        },
+        {
+          "name": "步数",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "步数"
+          }
+        },
+        {
+          "name": "CFG",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "CFG"
+          }
+        },
+        {
+          "name": "采样器",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "采样器"
+          }
+        },
+        {
+          "name": "调度器",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "调度器"
+          }
+        },
+        {
+          "name": "文件名",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "文件名"
+          }
+        },
+        {
+          "name": "参考图",
+          "type": "IMAGE",
+          "link": null,
+          "shape": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "视频",
+          "type": "VIDEO",
+          "links": [
+            9
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "预览",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 1
+        },
+        {
+          "name": "音频",
+          "type": "AUDIO",
+          "links": null,
+          "slot_index": 2
+        },
+        {
+          "name": "信息",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LazyAnimateGenerate"
+      },
+      "widgets_values": [
+        77,
+        6,
+        1.0,
+        "euler",
+        "simple",
+        "wan2.2/animate"
+      ],
+      "title": "Lazy 动作生成"
+    },
+    {
+      "id": 6,
+      "type": "SaveVideo",
+      "pos": [
+        1940,
+        40
+      ],
+      "size": [
+        320,
+        140
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 9
+        },
+        {
+          "name": "filename_prefix",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "filename_prefix"
+          }
+        },
+        {
+          "name": "format",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "format"
+          }
+        },
+        {
+          "name": "codec",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "codec"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "video/LazyAnimate",
+        "auto",
+        "auto"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "Note",
+      "pos": [
+        1480,
+        440
+      ],
+      "size": [
+        420,
+        160
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "text": "上面多LoRA 接动作模型。\n下面多LoRA 接替换模型。\n步数、CFG、采样器、调度器在生成节点上。\n角色替换需要在画面上点选角色。"
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      65,
+      "MODEL"
+    ],
+    [
+      2,
+      2,
+      0,
+      5,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      1,
+      1,
+      3,
+      65,
+      "MODEL"
+    ],
+    [
+      4,
+      3,
+      0,
+      5,
+      1,
+      "MODEL"
+    ],
+    [
+      5,
+      1,
+      2,
+      5,
+      2,
+      "CLIP"
+    ],
+    [
+      6,
+      1,
+      3,
+      5,
+      3,
+      "VAE"
+    ],
+    [
+      7,
+      1,
+      4,
+      5,
+      4,
+      "CLIP_VISION"
+    ],
+    [
+      8,
+      4,
+      0,
+      5,
+      5,
+      "STRING"
+    ],
+    [
+      9,
+      5,
+      0,
+      6,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "info": "Lazy 迁移模仿工作台：动作迁移与角色替换"
+  },
+  "version": 0.4
+}

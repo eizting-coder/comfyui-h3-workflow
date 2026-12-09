@@ -1,0 +1,135 @@
+{
+  "pack": "moss-llm-prompts",
+  "version": "1.8.0",
+  "updated": "2026-11-08",
+  "files": [
+    {
+      "id": "caption.faithful.en",
+      "path": "caption.faithful.en.txt",
+      "sha256": "77fd9786c0176535e53599e7cd67d1b64c005d93a34bef66a038a9510ecfdea4",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "caption.clean.en",
+      "path": "caption.clean.en.txt",
+      "sha256": "e95dd5941458e017242232c78ec1f97dc78b9dc39af3b12a8d259eda7529c660",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "caption.pass1.en",
+      "path": "caption.pass1.en.txt",
+      "sha256": "b4d22fb5b8c1b5e7678a3ac562cf243bdcd365fe881adf82c702e6f9b89840d7",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "caption.pass2.en",
+      "path": "caption.pass2.en.txt",
+      "sha256": "f1a12b84f73b2859464964106cb66fb16877e5648d9b415c87d052c4b19d36bd",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.method.en",
+      "path": "expand.method.en.txt",
+      "sha256": "20b7aa5d4eed129ca6b8bf9a40e2eb3e195167257570c24644cf2d001ef80825",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.moss_image.en",
+      "path": "expand.moss_image.en.txt",
+      "sha256": "2d4c85545604fb54d35fbd580efc18a5f55d31384b784c38f7a3daf0e082658c",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.moss_storyboard.zh",
+      "path": "expand.moss_storyboard.zh.txt",
+      "sha256": "2abc8c8cfd7aa3f09ce40307d06e2d745a503adf6ef949a629ca45ae1a9319c8",
+      "lang": "zh",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.cn_natural.zh",
+      "path": "expand.cn_natural.zh.txt",
+      "sha256": "f78192fb98b7f6ea247c69f45c01a5729c3831b3e98fe7317dc5ea8f53df315f",
+      "lang": "zh",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.generic_natural.en",
+      "path": "expand.generic_natural.en.txt",
+      "sha256": "a7633b665e255d308aeecef66209be7ec0733c8f77ff7328bf3882ed94fad0ba",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.generic_tags.en",
+      "path": "expand.generic_tags.en.txt",
+      "sha256": "8bee6910eb4af7e190ec78f35231d683b42c126426458d32ca8b6a34a92a2dbe",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.cinematic.en",
+      "path": "expand.cinematic.en.txt",
+      "sha256": "6cf4ff28646584917e006b30fa9b568304308e4bd44e3db153c7652a71a30a0d",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.h3.en",
+      "path": "expand.h3.en.txt",
+      "sha256": "44c189f628b7be6338a382141c84220213ea3e91ee688732e4174823607f834f",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "expand.h3_six.en",
+      "path": "expand.h3_six.en.txt",
+      "sha256": "f8b2eca4958c3a91db5ce5977efdca2c22a15e38f85b90e3cb4af949ed077d49",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "caption.h3.en",
+      "path": "caption.h3.en.txt",
+      "sha256": "6685a49dc65df53eac8ec7d272bae18e35b357e83b0c2146ea99f8ee8c1d28f0",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "caption.h3_six.en",
+      "path": "caption.h3_six.en.txt",
+      "sha256": "ecb63a5e0b04332fe8d63ff3ec243b0ed92c50471f8b809d2241589b7ace5735",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    },
+    {
+      "id": "edit.i2i.en",
+      "path": "edit.i2i.en.txt",
+      "sha256": "574b815bb98060c83b7091f60740b0a5756459d530823ba80e00aad1cb3e90db",
+      "lang": "en",
+      "license": "MIT",
+      "source": "Original; method informed by public sources"
+    }
+  ]
+}

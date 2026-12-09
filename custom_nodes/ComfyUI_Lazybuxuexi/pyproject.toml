@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-lazybuxuexi"
+description = "Lazy不学习的 ComfyUI 节点：Wan / MiniMax H3 导演台、Krea2、Qwen、合并台、YuE、超分补帧与修脸。"
+version = "1.1.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/hanava1002-blip/ComfyUI_Lazybuxuexi"
+
+[tool.comfy]
+PublisherId = "hanava1002-blip"
+DisplayName = "Lazy不学习"
+Icon = ""

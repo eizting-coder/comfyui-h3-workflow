@@ -1,0 +1,8 @@
+{
+  "architecture": "sm89",
+  "cuda_tag": "cu130",
+  "kernel_wheels": [
+    "spark_h3_kitchen-0.2.37+spark.h3.sm89.cu130.1-cp312-abi3-win_amd64.whl"
+  ],
+  "platform": "windows-x86_64"
+}
